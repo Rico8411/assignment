@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #0b1120;
+    color: #e2e8f0;
+    padding: 40px 20px;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    background-color: #151f32;
+    padding: 35px;
+    border-radius: 15px;
+    border: 1px solid #26364f;
+}
+
+h1 {
+    color: #38bdf8;
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #94a3b8;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+section {
+    background-color: #1e293b;
+    padding: 22px;
+    margin-bottom: 22px;
+    border-radius: 12px;
+    border: 1px solid #334155;
+}
+
+h2 {
+    color: #f59e0b;
+    font-size: 20px;
+    margin-bottom: 18px;
+    border-bottom: 1px solid #475569;
+    padding-bottom: 10px;
+}
+
+.items {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.items span {
+    background-color: #075985;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    min-width: 55px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.items span:hover {
+    background-color: #0284c7;
+    transform: translateY(-4px);
+}
+
+section p {
+    background-color: #27364c;
+    padding: 10px 15px;
+    margin-bottom: 10px;
+    border-radius: 7px;
+    color: #cbd5e1;
+}
+
+section p strong {
+    color: #38bdf8;
+}
+
+h3 {
+    color: #38bdf8;
+    margin: 15px 0 8px;
+    font-size: 17px;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+ul li {
+    background-color: #334155;
+    padding: 8px 16px;
+    border-radius: 7px;
+    color: #e2e8f0;
+    border-right: 3px solid #f59e0b;
+}
+
+section:last-child p {
+    display: inline-block;
+    margin: 5px;
+    background-color: #075985;
+    color: white;
+    padding: 9px 18px;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    .container {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    .items {
+        gap: 8px;
+    }
+}
